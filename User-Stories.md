@@ -51,7 +51,7 @@
 
 ### Days (CRUD)
 
-- As a logged out user, I want to be able to access a list of workout days that I've created
+- As a logged in user, I want to be able to access a list of workout days that I've created
     * So that I can see the types of workout days that are available to me to be added to a workout split
 
 - As a logged in user, I would like be able to create new workout days
