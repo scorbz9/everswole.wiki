@@ -11,7 +11,7 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Database Schema](https://github.com/scorbz9/everswole/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
-## [Layout](https://github.com/scorbz9/everswole/wiki/Layout
+## [Layout](https://github.com/scorbz9/everswole/wiki/Layout)
 Wireframes for certain views
 
 ## [Frontend Routes](https://github.com/scorbz9/everswole/wiki/Frontend-Routes)
