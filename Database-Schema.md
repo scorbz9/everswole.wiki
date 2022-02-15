@@ -13,7 +13,6 @@
 | name         | varchar(50) | not null |
 | user_id      | int         | not null |
 | start_date   | date        | not null |
-| end_date     | date        | not null |
 
 * `user_id` references `users` table
 
