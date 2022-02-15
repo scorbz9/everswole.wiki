@@ -13,6 +13,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Workout Splits
 * A logged in user may get, add, edit, and delete workout splits.
 
+  * `GET /api/splits/`
   * `GET /api/splits/<int:split_id>/`
   * `POST /api/splits/<int:split_id>/`
   * `PATCH /api/splits/<int:split_id>/`
