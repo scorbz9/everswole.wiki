@@ -27,3 +27,28 @@
 * `thursday_id` references `days` table
 * `friday_id` references `days` table
 * `saturday_id` references `days` table
+
+# Days
+| column name | data type    | details  |
+|-------------|--------------|----------|
+| id          | int          | pk       |
+| name        | varchar(50)  | not null |
+| notes       | varchar(500) |          |
+
+# WorkoutDays
+| column name | data type   | details |
+|-------------|-------------|---------|
+| id          | int         | pk      |
+| day_id      | int         | fk      |
+| workout_id  | int         | fk      |
+| goal        | varchar(30) |         |
+| actual      | varchar(30) |         |
+
+* `day_id` references `days` table
+* `workout_id` references `workouts` table
+
+# Workouts
+| column name | data type   | details          |
+|-------------|-------------|------------------|
+| id          | int         | pk               |
+| name        | varchar(50) | unique, not null |
