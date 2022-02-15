@@ -44,7 +44,7 @@
     * So that I can see what types of workouts I will be doing on given days, as well as view my past progress over the weeks
 
 - As a logged in user, I want to be able to edit a workout split
-    * So that I may update what workouts I perform on each day, in the event I change my mind about what workouts I will doing, or I make a mistake
+    * So that I may update what workouts I perform on each day, in the event I change my mind about what workouts I will be doing, or I make a mistake
 
 - As a logged in user, I want to be able to delete a workout split
     * So that I may recreate a split from the beginning if it becomes too difficult to edit, or I become ashamed of how weak I used to be and want to hide it from myself
