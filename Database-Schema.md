@@ -3,7 +3,7 @@
 |-----------------|-------------|------------------|
 | id              | int         | pk               |
 | username        | varchar(50) | not null, unique |
-| email           | varchar(50) | not null, unique |
+| email           | varchar(255) | not null, unique |
 | hashed_password | varchar(50) | not null         |
 
 # Splits
