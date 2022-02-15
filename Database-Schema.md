@@ -10,23 +10,11 @@
 |--------------|-------------|----------|
 | id           | int         | pk       |
 | name         | varchar(50) | not null |
-| sunday_id    | int         | fk       |
-| monday_id    | int         | fk       |
-| tuesday_id   | int         | fk       |
-| wednesday_id | int         | fk       |
-| thursday_id  | int         | fk       |
-| friday_id    | int         | fk       |
-| saturday_id  | int         | fk       |
+| user_id      | int         | not null |
 | start_date   | date        | not null |
 | end_date     | date        | not null |
 
-* `sunday_id` references `days` table
-* `monday_id` references `days` table
-* `tuesday_id` references `days` table
-* `wednesday_id` references `days` table
-* `thursday_id` references `days` table
-* `friday_id` references `days` table
-* `saturday_id` references `days` table
+* `user_id` references `users` table
 
 # Days
 
@@ -34,6 +22,9 @@
 |-------------|-------------|----------|
 | id          | int         | pk       |
 | name        | varchar(50) | not null |
+| split_id    | int         |          |
+
+* `split_id` references `splits` table
 
 # DaysExercises
 | column name | data type    | details |
@@ -55,4 +46,4 @@
 | name        | varchar(50) | unique, not null |
 
 # Schema Visualized
-![Everswole database schema](https://res.cloudinary.com/dzi47txgs/image/upload/v1644887325/capstone-db_bo8log.png)
+![Everswole database schema](https://res.cloudinary.com/dzi47txgs/image/upload/v1644942065/capstone-db_iop3sx.png)
