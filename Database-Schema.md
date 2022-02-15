@@ -2,9 +2,9 @@
 | column name     | data type   | details          |
 |-----------------|-------------|------------------|
 | id              | int         | pk               |
-| username        | varchar(50) | not null, unique |
+| username        | varchar(40) | not null, unique |
 | email           | varchar(255) | not null, unique |
-| hashed_password | varchar(50) | not null         |
+| hashed_password | varchar(255) | not null         |
 
 # Splits
 | column name  | data type   | details  |
