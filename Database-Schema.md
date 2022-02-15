@@ -54,4 +54,6 @@
 | id          | int         | pk               |
 | name        | varchar(50) | unique, not null |
 
+
+
 ![Everswole database schema](https://res.cloudinary.com/dzi47txgs/image/upload/v1644887325/capstone-db_bo8log.png)
