@@ -29,26 +29,29 @@
 * `saturday_id` references `days` table
 
 # Days
-| column name | data type    | details  |
-|-------------|--------------|----------|
-| id          | int          | pk       |
-| name        | varchar(50)  | not null |
-| notes       | varchar(500) |          |
 
-# DaysWorkouts
-| column name | data type   | details |
-|-------------|-------------|---------|
-| id          | int         | pk      |
-| day_id      | int         | fk      |
-| workout_id  | int         | fk      |
-| goal        | varchar(30) |         |
-| actual      | varchar(30) |         |
+| column name | data type   | details  |
+|-------------|-------------|----------|
+| id          | int         | pk       |
+| name        | varchar(50) | not null |
+
+# DaysExercises
+| column name | data type    | details |
+|-------------|--------------|---------|
+| id          | int          | pk      |
+| day_id      | int          | fk      |
+| workout_id  | int          | fk      |
+| goal        | varchar(30)  |         |
+| actual      | varchar(30)  |         |
+| notes       | varchar(500) |         |
 
 * `day_id` references `days` table
 * `workout_id` references `workouts` table
 
-# Workouts
+# Exercises
 | column name | data type   | details          |
 |-------------|-------------|------------------|
 | id          | int         | pk               |
 | name        | varchar(50) | unique, not null |
+
+![Everswole database schema](https://res.cloudinary.com/dzi47txgs/image/upload/v1644887325/capstone-db_bo8log.png)
