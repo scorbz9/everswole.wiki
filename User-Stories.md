@@ -27,7 +27,7 @@
      
  * As a logged in user, I want to log out via an easy to find log out button on the navigation bar
 	 * While on any page of the site
-		 * I can log out of my account and be redirected to the splash page for unauthetnicated users
+		 * I can log out of my account and be redirected to the splash page for unauthenticated users
 			 * So that I can easily log out to keep my information secure
 
 ### User Home Page
@@ -35,45 +35,43 @@
  - As a logged in user, I would like to have a navigation bar
      * So that I can easily access my user information and previous workout splits
 
-### Business Listing (CRUD)
+### Splits (CRUD)
 
-- As a logged in user, I would like to be able to create a new business listing if it does not exist 
-     * So that I can add my rating, review, and photos to that business
-     * And enable others to do the same
+- As a logged in user, I would like to be able to create a new workout split
+     * So that I can plan the workouts I want to perform on each day for a given week
 
-- As a logged in user, I would like be directed to the businesses that I have added
-    * So that I can read and edit my review, as well as reading reviews and ratings left by other members
+- As a logged in user, I would like be able to view the splits I've created, including the splits for the current week and past weeks
+    * So that I can see what types of workouts I will be doing on given days, as well as view my past progress over the weeks
 
-- As a logged in "admin" user, I want to be able to edit a business listing 
-    * So that the listing displays accurate information in the event a user enters inaccurate information
+- As a logged in user, I want to be able to edit a workout split
+    * So that I may update what workouts I perform on each day, in the event I change my mind about what workouts I will doing, or I make a mistake
 
-- As a logged in "admin" user, I want to be able to delete a business listing 
+- As a logged in user, I want to be able to delete a workout split
+    * So that I may recreate a split from the beginning if it becomes too difficult to edit, or I become ashamed of how weak I used to be and want to hide it from myself
 
-### Ratings and Reviews (CRUD)
+### Days (CRUD)
 
-- As a logged out user, I want to be able to access a list of reviews/ratings on a business listing page
-    * So that I can see what other people think about a given business
+- As a logged out user, I want to be able to access a list of workout days that I've created
+    * So that I can see the types of workout days that are available to me to be added to a workout split
 
-- As a logged in user, I would like be able to leave my own reviews/ratings for a particular business listing
-    * So that I can share my thoughts about a particular business with other users
+- As a logged in user, I would like be able to create new workout days
+    * So that I can easily add new sets of exercises to a given split
 
-- As a logged in user, I would like be able to edit the reviews/ratings I've left
-    * So I can fix typos I may have accidentally left in a review/rating
-    * And so that I can alter a review/rating in the event that my thoughts toward a business change
+- As a logged in user, I would like be able to edit workout days
+    * So I can fix typos I may have accidentally left in a workout day, or change a workout day if I later change my mind about how a given day should look
 
-- As a logged in user, I would like be able to delete the reviews/ratings I've left
-    * So that I can remove my thoughts on a particular business from public view
+- As a logged in user, I would like be able to delete workout days
+    * So that I can get rid of workout days that I am no longer using
 
-### Maps (Partial CRUD)
-- As a logged in user, I would like a map to display the location of a business listing
-    * So that I can see if that is somewhere I'm willing to travel if I'm in need of their services
+### Exercises (CRUD)
+- As a logged in user, I would like to be able to view a list of available exercises to be added to a workout day
+    * So that I can learn new exercises I haven't heard of and conveniently add them to a workout day
 
-- As a logged in "admin" user, I want to be able to edit the location of a specific business listing
-    * So that the location remains accurate in the event that the business listing moves locations or a user enters inaccurate information
+- As a logged in user, I want to be able to create a new exercise
+    * So that I can add an exercise to the list of available exercises if the exercises I want to do are not already included in the app
 
-### Search and Filters (Partial CRUD)
-- As a logged in user, I would like to search a business listing by name via the search bar
-    * So that I can find a business that provides the services that I need
+- As a logged in user, I want to be able to edit exercise names
+    * So that I can fix potential mistakes when creating new exercises
 
-- As a logged in user, I would like to filter the business listings by category
-    * So that I can see a list of business that match the type of service that I need
+- As a logged in user, I want to be able to delete exercises
+    * So that I can clear up room in my list of exercises in the event that I am no longer using an exercise
