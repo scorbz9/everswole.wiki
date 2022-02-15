@@ -20,3 +20,5 @@
 | start_date   | date        | not null |
 | end_date     | date        | not null |
 
+* `sunday_id` references `days` table
+* `sunday_id` references `days` table
