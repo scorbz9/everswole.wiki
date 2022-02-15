@@ -21,4 +21,9 @@
 | end_date     | date        | not null |
 
 * `sunday_id` references `days` table
-* `sunday_id` references `days` table
+* `monday_id` references `days` table
+* `tuesday_id` references `days` table
+* `wednesday_id` references `days` table
+* `thursday_id` references `days` table
+* `friday_id` references `days` table
+* `saturday_id` references `days` table
