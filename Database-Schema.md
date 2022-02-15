@@ -35,7 +35,7 @@
 | name        | varchar(50)  | not null |
 | notes       | varchar(500) |          |
 
-# WorkoutDays
+# DaysWorkouts
 | column name | data type   | details |
 |-------------|-------------|---------|
 | id          | int         | pk      |
