@@ -22,7 +22,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Exercises
 * A logged in user may get and add exercises.
 
-  * `GET /api/exercises/<int:exercise_id>/`
+  * `GET /api/exercises/`
   * `POST /api/exercises/<int:exercise_id>/`
   * `PATCH /api/exercises/<int:exercise_id>/`
   * `DELETE /api/exercises/<int:exercise_id>/`
