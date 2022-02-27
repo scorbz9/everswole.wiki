@@ -66,12 +66,3 @@
 ### Exercises (CRUD)
 - As a logged in user, I would like to be able to view a list of available exercises to be added to a workout day
     * So that I can learn new exercises I haven't heard of and conveniently add them to a workout day
-
-- As a logged in user, I want to be able to create a new exercise
-    * So that I can add an exercise to the list of available exercises if the exercises I want to do are not already included in the app
-
-- As a logged in user, I want to be able to edit exercise names
-    * So that I can fix potential mistakes when creating new exercises
-
-- As a logged in user, I want to be able to delete exercises
-    * So that I can clear up room in my list of exercises in the event that I am no longer using an exercise
