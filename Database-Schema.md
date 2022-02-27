@@ -23,8 +23,10 @@
 | id          | int         | pk       |
 | name        | varchar(50) | not null |
 | split_id    | int         |          |
+| user_id     | int         |          |
 
 * `split_id` references `splits` table
+* `user_id` references `users` table
 
 # DaysExercises
 | column name | data type    | details |
@@ -44,6 +46,3 @@
 |-------------|-------------|------------------|
 | id          | int         | pk               |
 | name        | varchar(50) | unique, not null |
-
-# Schema Visualized
-![Everswole database schema](https://res.cloudinary.com/dzi47txgs/image/upload/v1644942065/capstone-db_iop3sx.png)
