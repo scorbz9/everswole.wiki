@@ -15,7 +15,7 @@
 * A workout day will contain the exercises to be performed on a certain day, including goals for each exercise. Users are able to edit these days and record their actual performance once that day's workout has been completed. A user may also record notes for a given workout day.
 
 ## 4. Exercises
-* Logged in users are able to view, create, edit, or delete exercises to be added to a day's workout
+* Logged in users are able to view exercises to be added to a day's workout
 
 ## 5. Templates (Bonus Feature)
 * Logged in users are able to easily create new splits by reusing the information from previously created splits
